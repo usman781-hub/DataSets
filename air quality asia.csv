@@ -1,0 +1,101 @@
+Country,City,AQI Value,AQI Category,CO AQI Value,CO AQI Category,Ozone AQI Value,Ozone AQI Category,NO2 AQI Value,NO2 AQI Category
+Armenia,Ashtarak,39,Good,1,Good,29,Good,1,Good
+Armenia,Hrazdan,31,Good,0,Good,31,Good,0,Good
+Azerbaijan,Culfa,52,Moderate,1,Good,35,Good,0,Good
+Cambodia,Kampot,59,Moderate,1,Good,27,Good,0,Good
+China,Qinzhou,68,Moderate,2,Good,68,Moderate,1,Good
+China,Hangzhou,203,Very Unhealthy,5,Good,203,Very Unhealthy,5,Good
+China,Tianjin,142,Unhealthy for Sensitive Groups,4,Good,113,Unhealthy for Sensitive Groups,9,Good
+China,Xushan,112,Unhealthy for Sensitive Groups,2,Good,44,Good,4,Good
+China,Yancheng,155,Unhealthy,3,Good,155,Unhealthy,2,Good
+China,Yanji,69,Moderate,2,Good,48,Good,0,Good
+China,Fuzhou,168,Unhealthy,3,Good,168,Unhealthy,5,Good
+China,Fuzhou,168,Unhealthy,3,Good,168,Unhealthy,5,Good
+China,Yuanping,143,Unhealthy for Sensitive Groups,2,Good,35,Good,5,Good
+China,Yuncheng,187,Unhealthy,2,Good,36,Good,8,Good
+China,Zhaozhou,73,Moderate,2,Good,66,Moderate,0,Good
+China,Zhongshan,98,Moderate,3,Good,33,Good,9,Good
+China,Zhongshan,98,Moderate,3,Good,33,Good,9,Good
+China,Zhuji,156,Unhealthy,4,Good,45,Good,10,Good
+China,Anqiu,107,Unhealthy for Sensitive Groups,2,Good,107,Unhealthy for Sensitive Groups,5,Good
+China,Chaoyang,151,Unhealthy,3,Good,119,Unhealthy for Sensitive Groups,1,Good
+China,Beipiao,93,Moderate,2,Good,90,Moderate,1,Good
+China,Panshi,76,Moderate,3,Good,32,Good,2,Good
+China,Guilin,90,Moderate,3,Good,46,Good,3,Good
+China,Hengyang,169,Unhealthy,4,Good,169,Unhealthy,3,Good
+China,Hsinchu,138,Unhealthy for Sensitive Groups,3,Good,138,Unhealthy for Sensitive Groups,2,Good
+India,Darbhanga,247,Very Unhealthy,3,Good,162,Unhealthy,1,Good
+India,Dharmapuri,60,Moderate,1,Good,31,Good,1,Good
+India,Tekkali,155,Unhealthy,3,Good,82,Moderate,1,Good
+India,Jabalpur,170,Unhealthy,1,Good,38,Good,0,Good
+India,Umaria,163,Unhealthy,2,Good,92,Moderate,0,Good
+India,Govindgarh,307,Hazardous,1,Good,45,Good,0,Good
+India,Cuncolim,73,Moderate,0,Good,25,Good,0,Good
+India,Betma,153,Unhealthy,1,Good,34,Good,0,Good
+India,Bhiwandi,151,Unhealthy,1,Good,26,Good,1,Good
+India,Padra,156,Unhealthy,1,Good,33,Good,0,Good
+India,Phillaur,444,Hazardous,2,Good,111,Unhealthy for Sensitive Groups,1,Good
+India,Rafiganj,356,Hazardous,1,Good,60,Moderate,0,Good
+India,Phulpur,226,Very Unhealthy,1,Good,48,Good,1,Good
+India,Phulpur,226,Very Unhealthy,1,Good,48,Good,1,Good
+India,Gobindpur,175,Unhealthy,1,Good,51,Moderate,1,Good
+India,Maihar,171,Unhealthy,1,Good,36,Good,0,Good
+India,Khed,95,Moderate,0,Good,22,Good,0,Good
+India,Indore,150,Unhealthy,1,Good,30,Good,0,Good
+India,Kalavai,59,Moderate,1,Good,32,Good,0,Good
+India,Karambakkudi,84,Moderate,1,Good,40,Good,1,Good
+Indonesia,Pontianak,44,Good,1,Good,15,Good,0,Good
+Indonesia,Tarogong,88,Moderate,2,Good,53,Moderate,1,Good
+Indonesia,Binjai,92,Moderate,2,Good,45,Good,0,Good
+Indonesia,Prabumulih,49,Good,1,Good,30,Good,0,Good
+Japan,Tokorozawa,60,Moderate,1,Good,44,Good,3,Good
+Japan,Furano,29,Good,1,Good,26,Good,1,Good
+Japan,Iizuka,45,Good,1,Good,45,Good,0,Good
+Japan,Suzu,69,Moderate,1,Good,69,Moderate,1,Good
+Japan,Tajimi,52,Moderate,1,Good,34,Good,3,Good
+Japan,Takahagi,47,Good,1,Good,47,Good,1,Good
+Japan,Takahashi,36,Good,1,Good,36,Good,3,Good
+Japan,Odawara,39,Good,1,Good,38,Good,2,Good
+Japan,Sakurai,40,Good,1,Good,40,Good,2,Good
+Japan,Ena,42,Good,1,Good,42,Good,0,Good
+Japan,Hekinan,59,Moderate,1,Good,59,Moderate,1,Good
+Japan,Ichihara,74,Moderate,1,Good,74,Moderate,1,Good
+Japan,Kushiro,33,Good,1,Good,33,Good,0,Good
+Japan,Kushiro,33,Good,1,Good,33,Good,0,Good
+Japan,Inagi,78,Moderate,1,Good,78,Moderate,3,Good
+Japan,Ishigaki,116,Unhealthy for Sensitive Groups,2,Good,116,Unhealthy for Sensitive Groups,0,Good
+Kazakhstan,Pavlodar,50,Good,1,Good,41,Good,0,Good
+Malaysia,Batu Gajah,92,Moderate,2,Good,57,Moderate,1,Good
+Pakistan,Bahawalnagar,500,Hazardous,1,Good,38,Good,1,Good
+Pakistan,Bat Khela,117,Unhealthy for Sensitive Groups,1,Good,117,Unhealthy for Sensitive Groups,1,Good
+Pakistan,Bhalwal,179,Unhealthy,3,Good,179,Unhealthy,2,Good
+Pakistan,Harunabad,500,Hazardous,1,Good,43,Good,0,Good
+Philippines,Dipolog,30,Good,1,Good,17,Good,0,Good
+Philippines,Toboso,54,Moderate,1,Good,20,Good,0,Good
+Philippines,Jasaan,59,Moderate,1,Good,32,Good,0,Good
+Philippines,Indang,50,Good,0,Good,24,Good,0,Good
+Philippines,Tagaytay,41,Good,1,Good,25,Good,1,Good
+Philippines,Talacogon,37,Good,1,Good,19,Good,0,Good
+Philippines,Tantangan,35,Good,1,Good,20,Good,0,Good
+Philippines,Bangued,27,Good,0,Good,23,Good,0,Good
+Philippines,Catbalogan,68,Moderate,1,Good,26,Good,0,Good
+Philippines,Baras,51,Moderate,1,Good,27,Good,1,Good
+Philippines,Baras,51,Moderate,1,Good,27,Good,1,Good
+Philippines,Palo,55,Moderate,1,Good,20,Good,0,Good
+Philippines,Romblon,50,Good,1,Good,23,Good,0,Good
+Philippines,Lianga,50,Good,1,Good,20,Good,0,Good
+Philippines,Lucena,32,Good,1,Good,29,Good,0,Good
+Philippines,Lucena,32,Good,1,Good,29,Good,0,Good
+Philippines,Lucena,32,Good,1,Good,29,Good,0,Good
+Philippines,Lucena,32,Good,1,Good,29,Good,0,Good
+Thailand,Ban Phai,52,Moderate,0,Good,28,Good,0,Good
+Thailand,Nong Bua,38,Good,0,Good,20,Good,0,Good
+Thailand,Phatthalung,59,Moderate,1,Good,27,Good,0,Good
+Thailand,Phetchaburi,35,Good,0,Good,17,Good,0,Good
+Thailand,Ranong,36,Good,0,Good,16,Good,0,Good
+Thailand,Lam Luk Ka,66,Moderate,1,Good,28,Good,1,Good
+Turkey,Tunceli,62,Moderate,0,Good,35,Good,0,Good
+Turkey,Tatvan,45,Good,0,Good,45,Good,0,Good
+Turkey,Samsun,36,Good,1,Good,36,Good,0,Good
+Turkey,Develi,46,Good,1,Good,29,Good,0,Good
+Turkey,Kilis,64,Moderate,1,Good,41,Good,0,Good
